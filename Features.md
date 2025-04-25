@@ -55,7 +55,6 @@ Occur in response to some type of trigger event
 ### When *any* message gets posted
 
 - Responds to messages containing "this is really weird" or "this is weird" with a GIF
-- Replies with a joke if a message contains negative sentiment about Lord of the Rings
 
 ### When a new member joins the server
 
