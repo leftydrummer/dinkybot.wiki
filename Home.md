@@ -1,1 +1,1 @@
-Welcome to the dinkybot wiki!
+Welcome to the DinkyBot wiki!
