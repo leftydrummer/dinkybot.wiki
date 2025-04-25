@@ -14,7 +14,7 @@ User-initiated commands that make the bot perform actions. All users can access 
 
 **Usage:** `/dy`
 
-![hello](./assets/dy-optimized.gif)
+<img src="./assets/weird-optimized.gif"/>
 
 ### `/latest-episode`
 
