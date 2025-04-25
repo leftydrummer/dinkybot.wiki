@@ -1,8 +1,5 @@
 ## Slash Commands
 
-![image](https://github.com/user-attachments/assets/4150f410-5904-4c7b-9535-d1095843413d)
-
-
 User-initiated commands that make the bot perform actions. All users can access by typing "/" followed by the command.
 
 ### `/weird`
@@ -16,6 +13,8 @@ User-initiated commands that make the bot perform actions. All users can access 
 **Description:** Posts the "DINK YOURSELF" GIF
 
 **Usage:** `/dy`
+
+![image](https://github.com/user-attachments/assets/8b06920e-d169-43ce-9952-93d52ef69573)
 
 ### `/latest-episode`
 
