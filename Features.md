@@ -8,7 +8,7 @@ User-initiated commands that make the bot perform actions. All users can access 
 
 **Usage:** `/weird`
 
-![image](https://raw.githubusercontent.com/leftydrummer99/dinkybot/main/assets/weird-optimized.gif)
+![image](https://github.com/leftydrummer/dinkybot/blob/main/assets/weird-optimized.gif)
 
 ### `/dy`
 
