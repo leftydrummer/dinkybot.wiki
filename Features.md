@@ -69,7 +69,7 @@ Big thanks to the folks over at [yt-dlp](https://github.com/yt-dlp/yt-dlp)
 
 **Description:** Shows some technical info about the bot and the hosting environment for debug purposes
 
-**Usage:** `/debug-info [private]`
+**Usage:** `/debug-info`
 
 ## Events
 Occur in response to some type of trigger event 
