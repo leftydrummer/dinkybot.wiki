@@ -52,12 +52,12 @@ User-initiated commands that make the bot perform actions. All users can access 
 ## Events
 Occur in response to some type of trigger event 
 
-### When *any* message gets posted:
+### When *any* message gets posted
 
 - Responds to messages containing "this is really weird" or "this is weird" with a GIF
 - Replies with a joke if a message contains negative sentiment about Lord of the Rings
 
-### When a new member joins the server:
+### When a new member joins the server
 
 - Sends a welcome message and GIF to the `intros` channel
 
@@ -68,15 +68,3 @@ Bot will execute these on a defined schedule
 
 - Checks the podcast RSS feed every 10 minutes
 - Sends an embed to the podcast-chatter channel if there's a new episode
-
-## Events
-
-Things the bot does automatically in response to something occurring.
-
-- **Ready alert** - Sends a "Hello World!" message to the channel `general` when the bot handshakes with Discord and comes online.
-- **New member welcome** - Sends a welcome message and GIF to the `intros` channel when a new member joins the server.
-<details>
-<summary>Secret fun stuff 🤭</summary>
-
-- **"This is weird" listener** - Automatically posts the "this is weird" GIF when a message in a channel contains "this is weird" or "this is really weird".
-</details>
