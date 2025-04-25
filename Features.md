@@ -1,0 +1,63 @@
+## Slash Commands
+
+User-initiated commands that make the bot perform actions. All users can access by typing "/" followed by the command.
+
+### `/weird`
+
+**Description:** Posts the "this is really weird" GIF 🦶
+
+**Usage:** `/weird`
+
+### `/dy`
+
+**Description:** Posts the "DINK YOURSELF" GIF
+
+**Usage:** `/dy`
+
+### `/latest-episode`
+
+**Description:** Get the latest podcast episode
+
+**Usage:** `/latest-episode [private]`
+
+**Parameters:**
+
+- `private` (optional): If true, only you can see the response (default: true)
+
+### `/search-episodes`
+
+**Description:** Search the podcast catalog by title
+
+**Usage:** `/search-episodes <query> [private]`
+
+**Parameters:**
+
+- `query`: The search query for the episode title
+- `private` (optional): If true, only you can see the response (default: true)
+
+### `/help`
+
+**Description:** Show bot help info
+
+**Usage:** `/help [private]`
+
+**Parameters:**
+
+- `private` (optional): If true, only you can see the response (default: true)
+
+## Events
+
+Things the bot does automatically in response to something occurring.
+
+- **Ready alert** - Sends a "Hello World!" message to the channel `general` when the bot handshakes with Discord and comes online.
+- **New member welcome** - Sends a welcome message and GIF to the `intros` channel when a new member joins the server.
+<details>
+<summary>Secret fun stuff 🤭</summary>
+
+- **"This is weird" listener** - Automatically posts the "this is weird" GIF when a message in a channel contains "this is weird" or "this is really weird".
+- **Anti-LOTR talk detection** - Posts a joke warning when a message contains negative sentiment about LOTR.
+</details>
+<br>
+<footer>
+Join the Dinky Podcast community to interact with DinkyBot and connect with fellow DINKs and SINKs!
+</footer>
