@@ -8,7 +8,7 @@ User-initiated commands that make the bot perform actions. All users can access 
 
 **Usage:** `/weird`
 
-![image](/assets/weird-optimized.gf)
+![image](/assets/weird-optimized.gif)
 
 ### `/dy`
 
