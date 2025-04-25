@@ -39,6 +39,14 @@ User-initiated commands that make the bot perform actions. All users can access 
 - `query`: The search query for the episode title
 - `private` (optional): If true, only you can see the response (default: true)
 
+### `/video-link`
+
+**Description:** Processes links from video services (TikTok, Instagram, Youtube) into a nice inline video embed
+
+**Usage:** `/video-link [private]`
+
+This will present the user with a modal dialog where they can enter the link URL, the app will then attempt to extract and repost the link
+
 ### `/help`
 
 **Description:** Show bot help info
