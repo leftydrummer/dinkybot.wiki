@@ -16,7 +16,7 @@ User-initiated commands that make the bot perform actions. All users can access 
 
 **Usage:** `/dy`
 
-![image](https://github.com/user-attachments/assets/8b06920e-d169-43ce-9952-93d52ef69573)
+[![image](https://github.com/user-attachments/assets/8b06920e-d169-43ce-9952-93d52ef69573)](https://github.com/leftydrummer/dinkybot/blob/main/assets/dy-optimized.gif)
 
 ### `/latest-episode`
 
