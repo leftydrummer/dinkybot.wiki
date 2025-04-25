@@ -1,7 +1,3 @@
-### 🛠 Required Permissions
-
-The link above will present the user with an authorization flow, inviting the bot to the server and requesting the following permissions be granted to it. These are necessary for the bot to function properly, and I've tried to break them down below for transparency. 
-
 #### View Channels
 - Allows the bot to read the list of channels in a server.
 - Needs visibility into server channels in order to be able to send messages.
