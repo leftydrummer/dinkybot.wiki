@@ -76,6 +76,9 @@ Things the bot does automatically in response to something occurring.
 <details>
 <summary>Secret fun stuff 🤭</summary>
 
+![image](https://github.com/user-attachments/assets/50aeb0cb-a56f-4a46-a985-266f9940676c)
+
+
 - **"This is weird" listener** - Automatically posts the "this is weird" GIF when a message in a channel contains "this is weird" or "this is really weird".
 - **Anti-LOTR talk detection** - Posts a joke warning when a message contains negative sentiment about LOTR.
 </details>
