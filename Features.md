@@ -1,5 +1,8 @@
 ## Slash Commands
 
+![image](https://github.com/user-attachments/assets/4150f410-5904-4c7b-9535-d1095843413d)
+
+
 User-initiated commands that make the bot perform actions. All users can access by typing "/" followed by the command.
 
 ### `/weird`
@@ -13,8 +16,6 @@ User-initiated commands that make the bot perform actions. All users can access 
 **Description:** Posts the "DINK YOURSELF" GIF
 
 **Usage:** `/dy`
-
-<img src="./assets/weird-optimized.gif"/>
 
 ### `/latest-episode`
 
@@ -75,9 +76,6 @@ Things the bot does automatically in response to something occurring.
 - **New member welcome** - Sends a welcome message and GIF to the `intros` channel when a new member joins the server.
 <details>
 <summary>Secret fun stuff 🤭</summary>
-
-![image](https://github.com/user-attachments/assets/50aeb0cb-a56f-4a46-a985-266f9940676c)
-
 
 - **"This is weird" listener** - Automatically posts the "this is weird" GIF when a message in a channel contains "this is weird" or "this is really weird".
 - **Anti-LOTR talk detection** - Posts a joke warning when a message contains negative sentiment about LOTR.
