@@ -16,6 +16,27 @@ User-initiated commands that make the bot perform actions. All users can access 
 
 ### `/latest-episode`
 
+## Events
+Occur in response to some type of trigger event 
+
+### When *any* message gets posted:
+
+- Responds to messages containing "this is really weird" or "this is weird" with a GIF
+- Replies with a joke if a message contains negative sentiment about Lord of the Rings
+
+### When a new member joins the server:
+
+- Sends a welcome message and GIF to the `intros` channel
+
+## Tasks
+Bot will execute these on a defined schedule
+
+### Podcast Feed Check
+
+- Checks the podcast RSS feed every 10 minutes
+- Sends an embed to the podcast-chatter channel if there's a new episode
+
+
 **Description:** Get the latest podcast episode
 
 **Usage:** `/latest-episode [private]`
