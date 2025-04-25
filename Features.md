@@ -2,6 +2,12 @@
 
 User-initiated commands that make the bot perform actions. All users can access by typing "/" followed by the command.
 
+### `/gf`
+
+**Description:** Posts the "GET FUCKED" image
+
+**Usage:** `/gf`
+
 ### `/weird`
 
 **Description:** Posts the "this is really weird" GIF 🦶
@@ -47,6 +53,8 @@ User-initiated commands that make the bot perform actions. All users can access 
 
 This will present the user with a modal dialog where they can enter the link URL, the app will then attempt to extract and repost the link
 
+Big thanks to the folks over at [yt-dlp](https://github.com/yt-dlp/yt-dlp)
+
 ### `/help`
 
 **Description:** Show bot help info
@@ -56,6 +64,12 @@ This will present the user with a modal dialog where they can enter the link URL
 **Parameters:**
 
 - `private` (optional): If true, only you can see the response (default: true)
+
+### `/debug-info`
+
+**Description:** Shows some technical info about the bot and the hosting environment for debug purposes
+
+**Usage:** `/debug-info [private]`
 
 ## Events
 Occur in response to some type of trigger event 
