@@ -8,6 +8,8 @@ User-initiated commands that make the bot perform actions. All users can access 
 
 **Usage:** `/weird`
 
+![image](https://github.com/user-attachments/assets/5e7d849e-c3bb-4243-a3c9-3a8b2a3b52bf)
+
 ### `/dy`
 
 **Description:** Posts the "DINK YOURSELF" GIF
